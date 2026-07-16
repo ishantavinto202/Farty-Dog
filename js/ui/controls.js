@@ -44,12 +44,15 @@ if (bundleKeys.length > 1) {
   });
 }
 
-// voxel music note: stem + two beam blocks + note heads
-const NOTE = [[4,1],[4,2],[4,3],[4,4],[5,1],[6,1],[6,2],[6,3],[6,4],[3,5],[3.6,5.4],[5,5],[5.6,5.4]];
-const MUSIC_ICON_ON = voxSvg(NOTE.map(([x,y]) => [x, y, "#e8d5ae", "#fdf3dc", "#b8934f"]));
+// voxel music note + pause bars (rebuilt, optically centered in 40×40 viewBox)
+const NOTE_ON = [[2.5,1.3],[2.5,2.3],[2.5,3.3],[2.5,4.3],[3.5,1.3],[4.5,1.3],[4.5,2.3],[4.5,3.3],[4.5,4.3],[1.5,5.3],[2.1,5.7],[3.5,5.3],[4.1,5.7]];
+const NOTE_OFF = [[3.5,1.25],[3.5,2.25],[3.5,3.25],[3.5,4.25],[4.5,1.25],[5.5,1.25],[5.5,2.25],[5.5,3.25],[5.5,4.25],[2.5,5.25],[3.1,5.65],[4.5,5.25],[5.1,5.65]];
+const NOTE_X_OFF = [[0.5,1.25],[2.0,2.75],[3.5,4.25],[5.0,5.75],[5.0,1.25],[2.0,4.25],[0.5,5.75]];
+const PAUSE = [[1.55,1.5],[1.55,2.5],[1.55,3.5],[1.55,4.5],[1.55,5.5],[4.55,1.5],[4.55,2.5],[4.55,3.5],[4.55,4.5],[4.55,5.5]];
+const MUSIC_ICON_ON = voxSvg(NOTE_ON.map(([x,y]) => [x, y, "#e8d5ae", "#fdf3dc", "#b8934f"]));
 const MUSIC_ICON_OFF = voxSvg(
-  NOTE.map(([x,y]) => [x, y, "#7c7488", "#a29aae", "#57505f"])
-  .concat([[1,1],[2.5,2.5],[4,4],[5.5,5.5],[5.5,1],[2.5,4],[1,5.5]].map(([x,y]) => [x, y, "#e8452f", "#ff7a5e", "#a32615"]))
+  NOTE_OFF.map(([x,y]) => [x, y, "#7c7488", "#a29aae", "#57505f"])
+  .concat(NOTE_X_OFF.map(([x,y]) => [x, y, "#e8452f", "#ff7a5e", "#a32615"]))
 );
 const musicBtn = document.getElementById("musicBtn");
 musicBtn.innerHTML = MUSIC_ICON_ON;
@@ -66,8 +69,7 @@ let paused = false, musicStopped = false;
 const pauseBtn = document.getElementById("pauseBtn");
 const pauseOverlay = document.getElementById("pauseOverlay");
 pauseBtn.innerHTML = voxSvg(
-  [[2,1],[2,2],[2,3],[2,4],[2,5],[5,1],[5,2],[5,3],[5,4],[5,5]]
-  .map(([x,y]) => [x, y, "#e8d5ae", "#fdf3dc", "#b8934f"])
+  PAUSE.map(([x,y]) => [x, y, "#e8d5ae", "#fdf3dc", "#b8934f"])
 );
 function setPaused(p) {
   paused = p;
