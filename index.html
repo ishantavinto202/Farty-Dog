@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Farty Dog</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="viewportShell"><div id="gameViewport">
+  <canvas id="game" width="390" height="844"></canvas>
+  <div id="sfxBtn"><svg width="26" height="26" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="17" width="5" height="5" fill="#e8d5ae"></rect><rect x="2" y="17" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="5.4" y="17" width="1.6" height="5" fill="#b8934f"></rect><rect x="2" y="22" width="5" height="5" fill="#e8d5ae"></rect><rect x="2" y="22" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="5.4" y="22" width="1.6" height="5" fill="#b8934f"></rect><rect x="7" y="17" width="5" height="5" fill="#e8d5ae"></rect><rect x="7" y="17" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="10.4" y="17" width="1.6" height="5" fill="#b8934f"></rect><rect x="7" y="22" width="5" height="5" fill="#e8d5ae"></rect><rect x="7" y="22" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="10.4" y="22" width="1.6" height="5" fill="#b8934f"></rect><rect x="12" y="12" width="5" height="5" fill="#e8d5ae"></rect><rect x="12" y="12" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="15.4" y="12" width="1.6" height="5" fill="#b8934f"></rect><rect x="12" y="17" width="5" height="5" fill="#e8d5ae"></rect><rect x="12" y="17" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="15.4" y="17" width="1.6" height="5" fill="#b8934f"></rect><rect x="12" y="22" width="5" height="5" fill="#e8d5ae"></rect><rect x="12" y="22" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="15.4" y="22" width="1.6" height="5" fill="#b8934f"></rect><rect x="12" y="27" width="5" height="5" fill="#e8d5ae"></rect><rect x="12" y="27" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="15.4" y="27" width="1.6" height="5" fill="#b8934f"></rect><rect x="17" y="7" width="5" height="5" fill="#e8d5ae"></rect><rect x="17" y="7" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="20.4" y="7" width="1.6" height="5" fill="#b8934f"></rect><rect x="17" y="12" width="5" height="5" fill="#e8d5ae"></rect><rect x="17" y="12" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="20.4" y="12" width="1.6" height="5" fill="#b8934f"></rect><rect x="17" y="17" width="5" height="5" fill="#e8d5ae"></rect><rect x="17" y="17" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="20.4" y="17" width="1.6" height="5" fill="#b8934f"></rect><rect x="17" y="22" width="5" height="5" fill="#e8d5ae"></rect><rect x="17" y="22" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="20.4" y="22" width="1.6" height="5" fill="#b8934f"></rect><rect x="17" y="27" width="5" height="5" fill="#e8d5ae"></rect><rect x="17" y="27" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="20.4" y="27" width="1.6" height="5" fill="#b8934f"></rect><rect x="17" y="32" width="5" height="5" fill="#e8d5ae"></rect><rect x="17" y="32" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="20.4" y="32" width="1.6" height="5" fill="#b8934f"></rect><rect x="27" y="12" width="5" height="5" fill="#ffd23f"></rect><rect x="27" y="12" width="5" height="1.6" fill="#ffe98a"></rect><rect x="30.4" y="12" width="1.6" height="5" fill="#c99a12"></rect><rect x="32" y="17" width="5" height="5" fill="#ffd23f"></rect><rect x="32" y="17" width="5" height="1.6" fill="#ffe98a"></rect><rect x="35.4" y="17" width="1.6" height="5" fill="#c99a12"></rect><rect x="32" y="22" width="5" height="5" fill="#ffd23f"></rect><rect x="32" y="22" width="5" height="1.6" fill="#ffe98a"></rect><rect x="35.4" y="22" width="1.6" height="5" fill="#c99a12"></rect><rect x="27" y="27" width="5" height="5" fill="#ffd23f"></rect><rect x="27" y="27" width="5" height="1.6" fill="#ffe98a"></rect><rect x="30.4" y="27" width="1.6" height="5" fill="#c99a12"></rect></svg></div>
+  <div id="musicBtn"><svg width="26" height="26" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect x="22" y="7" width="5" height="5" fill="#e8d5ae"></rect><rect x="22" y="7" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="25.4" y="7" width="1.6" height="5" fill="#b8934f"></rect><rect x="22" y="12" width="5" height="5" fill="#e8d5ae"></rect><rect x="22" y="12" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="25.4" y="12" width="1.6" height="5" fill="#b8934f"></rect><rect x="22" y="17" width="5" height="5" fill="#e8d5ae"></rect><rect x="22" y="17" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="25.4" y="17" width="1.6" height="5" fill="#b8934f"></rect><rect x="22" y="22" width="5" height="5" fill="#e8d5ae"></rect><rect x="22" y="22" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="25.4" y="22" width="1.6" height="5" fill="#b8934f"></rect><rect x="27" y="7" width="5" height="5" fill="#e8d5ae"></rect><rect x="27" y="7" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="30.4" y="7" width="1.6" height="5" fill="#b8934f"></rect><rect x="32" y="7" width="5" height="5" fill="#e8d5ae"></rect><rect x="32" y="7" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="35.4" y="7" width="1.6" height="5" fill="#b8934f"></rect><rect x="32" y="12" width="5" height="5" fill="#e8d5ae"></rect><rect x="32" y="12" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="35.4" y="12" width="1.6" height="5" fill="#b8934f"></rect><rect x="32" y="17" width="5" height="5" fill="#e8d5ae"></rect><rect x="32" y="17" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="35.4" y="17" width="1.6" height="5" fill="#b8934f"></rect><rect x="32" y="22" width="5" height="5" fill="#e8d5ae"></rect><rect x="32" y="22" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="35.4" y="22" width="1.6" height="5" fill="#b8934f"></rect><rect x="17" y="27" width="5" height="5" fill="#e8d5ae"></rect><rect x="17" y="27" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="20.4" y="27" width="1.6" height="5" fill="#b8934f"></rect><rect x="20" y="29" width="5" height="5" fill="#e8d5ae"></rect><rect x="20" y="29" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="23.4" y="29" width="1.6" height="5" fill="#b8934f"></rect><rect x="27" y="27" width="5" height="5" fill="#e8d5ae"></rect><rect x="27" y="27" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="30.4" y="27" width="1.6" height="5" fill="#b8934f"></rect><rect x="30" y="29" width="5" height="5" fill="#e8d5ae"></rect><rect x="30" y="29" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="33.4" y="29" width="1.6" height="5" fill="#b8934f"></rect></svg></div>
+  <div id="pauseBtn" style="display: none;"><svg width="26" height="26" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect x="12" y="7" width="5" height="5" fill="#e8d5ae"></rect><rect x="12" y="7" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="15.4" y="7" width="1.6" height="5" fill="#b8934f"></rect><rect x="12" y="12" width="5" height="5" fill="#e8d5ae"></rect><rect x="12" y="12" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="15.4" y="12" width="1.6" height="5" fill="#b8934f"></rect><rect x="12" y="17" width="5" height="5" fill="#e8d5ae"></rect><rect x="12" y="17" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="15.4" y="17" width="1.6" height="5" fill="#b8934f"></rect><rect x="12" y="22" width="5" height="5" fill="#e8d5ae"></rect><rect x="12" y="22" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="15.4" y="22" width="1.6" height="5" fill="#b8934f"></rect><rect x="12" y="27" width="5" height="5" fill="#e8d5ae"></rect><rect x="12" y="27" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="15.4" y="27" width="1.6" height="5" fill="#b8934f"></rect><rect x="27" y="7" width="5" height="5" fill="#e8d5ae"></rect><rect x="27" y="7" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="30.4" y="7" width="1.6" height="5" fill="#b8934f"></rect><rect x="27" y="12" width="5" height="5" fill="#e8d5ae"></rect><rect x="27" y="12" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="30.4" y="12" width="1.6" height="5" fill="#b8934f"></rect><rect x="27" y="17" width="5" height="5" fill="#e8d5ae"></rect><rect x="27" y="17" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="30.4" y="17" width="1.6" height="5" fill="#b8934f"></rect><rect x="27" y="22" width="5" height="5" fill="#e8d5ae"></rect><rect x="27" y="22" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="30.4" y="22" width="1.6" height="5" fill="#b8934f"></rect><rect x="27" y="27" width="5" height="5" fill="#e8d5ae"></rect><rect x="27" y="27" width="5" height="1.6" fill="#fdf3dc"></rect><rect x="30.4" y="27" width="1.6" height="5" fill="#b8934f"></rect></svg></div>
+
+  <div class="overlay hidden" id="pauseOverlay">
+    <div class="kicker">PAUSED</div>
+    <div class="cta">TAP TO RESUME</div>
+    <div class="lvlBtn" id="skipBtn">SKIP TRACK</div>
+    <div class="lvlBtn" id="homeBtn">RETURN TO HOME</div>
+  </div>
+
+  <div class="overlay hidden" id="startOverlay">
+    <img class="logoImg" src="assets/images/logo.webp" alt="Farty Dog">
+    <div class="cta">TAP TO PLAY</div>
+    <div class="lvlBtn" id="lvlBtn">LEVEL: SUBURB</div>
+    <div class="lvlBtn" id="fartBtn" style="">FARTS: FOLDER2</div>
+  </div>
+
+  <div class="overlay" id="overOverlay">
+    <div class="kicker">RUN COMPLETE</div>
+    <div class="finalScore" id="finalScore">0</div>
+    <div class="statRow">
+      <div class="stat"><b id="statBest">0</b><span>BEST TODAY</span></div>
+      <div class="stat"><b id="statSwish">0</b><span>SWISHES</span></div>
+      <div class="stat"><b id="statStreak">0</b><span>TOP STREAK</span></div>
+    </div>
+    <div class="cta">TAP TO PLAY AGAIN</div>
+    <div class="lvlBtn" id="lvlBtn2">LEVEL: SUBURB</div>
+  </div>
+  </div></div>
+</div>
+  <script src="js/managers/themes.js"></script>
+  <script src="js/core/config.js"></script>
+  <script src="js/managers/trio.js"></script>
+  <script src="js/core/canvas.js"></script>
+  <script src="js/managers/level.js"></script>
+  <script src="js/core/state.js"></script>
+  <script src="js/entities/world.js"></script>
+  <script src="js/managers/audio-assets.js"></script>
+  <script src="js/managers/audio.js"></script>
+  <script src="js/managers/music.js"></script>
+  <script src="js/ui/game-flow.js"></script>
+  <script src="js/ui/input.js"></script>
+  <script src="js/ui/controls.js"></script>
+  <script src="js/systems/update.js"></script>
+  <script src="js/systems/render.js"></script>
+  <script src="js/core/loop.js"></script>
+</body>
+</html>
