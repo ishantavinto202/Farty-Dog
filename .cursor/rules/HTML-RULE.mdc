@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+---
+
+Do NOT add any npm packages. - Do NOT add external libraries. - Do NOT add build tools. - Do NOT use frameworks. - Do NOT change gameplay. - Refactor only. - Preserve identical behavior. - Complete one phase before the next.
